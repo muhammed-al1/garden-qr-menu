@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <title>Yönetim Paneli | GARDEN</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <header class="admin-header">
+    <a class="back-link" href="index.html">← Menüyü görüntüle</a>
+    <div>
+      <p class="logo">GARDEN</p>
+      <div class="sub">YÖNETİM PANELİ</div>
+    </div>
+    <span></span>
+  </header>
+
+  <main class="admin-wrap">
+    <section id="loginPanel" class="login-card">
+      <p class="eyebrow">YÖNETİCİ ALANI</p>
+      <h1>Hoş geldin</h1>
+      <p class="muted">Demo paneline giriş yapmak için bilgileri kullan.</p>
+      <form id="loginForm">
+        <label for="username">Kullanıcı adı</label>
+        <input id="username" value="admin" autocomplete="username" required>
+        <label for="password">Şifre</label>
+        <input id="password" type="password" value="garden123" autocomplete="current-password" required>
+        <button class="primary-btn full" type="submit">Giriş yap</button>
+        <p id="loginError" class="error" role="alert"></p>
+      </form>
+      <p class="demo-note">Demo giriş bilgileri: <b>admin</b> / <b>garden123</b></p>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="dashboard-top">
+        <div>
+          <p class="eyebrow">GARDEN COFFEE & MORE</p>
+          <h1>Menü yönetimi</h1>
+          <p class="muted">Ürünleri buradan düzenle. Kaydettiğin değişiklikler bu tarayıcıdaki QR menüde görünür.</p>
+        </div>
+        <button id="logoutBtn" class="outline-btn">Çıkış yap</button>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card"><span>Toplam ürün</span><strong id="totalCount">0</strong></div>
+        <div class="stat-card"><span>Kategoriler</span><strong id="categoryCount">0</strong></div>
+        <div class="stat-card"><span>Yayındaki ürün</span><strong id="activeCount">0</strong></div>
+      </div>
+
+      <div class="admin-columns">
+        <section class="panel-card">
+          <div class="panel-heading">
+            <div><p class="eyebrow">ÜRÜN KATALOĞU</p><h2>Ürünler</h2></div>
+            <button id="newProductBtn" class="primary-btn">+ Yeni ürün</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ürün</th><th>Kategori</th><th>Fiyat</th><th>Durum</th><th>İşlem</th></tr></thead>
+              <tbody id="productTable"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel-card form-card">
+          <p class="eyebrow">ÜRÜN BİLGİLERİ</p>
+          <h2 id="formTitle">Yeni ürün ekle</h2>
+          <form id="productForm">
+            <input type="hidden" id="productId">
+            <label for="productName">Ürün adı</label>
+            <input id="productName" placeholder="Örn. Cappuccino" required>
+            <label for="productCategory">Kategori</label>
+            <input id="productCategory" list="categoryOptions" placeholder="Örn. Sıcak Kahveler" required>
+            <datalist id="categoryOptions"></datalist>
+            <label for="productPrice">Fiyat (₺)</label>
+            <input id="productPrice" type="number" min="0" step="0.01" placeholder="120" required>
+            <label for="productDescription">Açıklama</label>
+            <textarea id="productDescription" rows="3" placeholder="Ürün açıklaması"></textarea>
+            <label for="productImage">Fotoğraf bağlantısı (URL)</label>
+            <input id="productImage" type="url" placeholder="https://...">
+            <label class="check-row"><input id="productAvailable" type="checkbox" checked> Menüde yayında göster</label>
+            <div class="form-actions">
+              <button class="primary-btn full" type="submit">Kaydet</button>
+              <button id="cancelEditBtn" class="outline-btn full" type="button">Temizle</button>
+            </div>
+            <p id="formMessage" class="success" role="status"></p>
+          </form>
+        </section>
+      </div>
+      <p class="storage-warning">Önemli: Bu sürüm bir demo prototipidir. Bilgiler yalnızca bu tarayıcıda saklanır; başka cihazlarla paylaşılmaz. Gerçek işletme kullanımı için güvenli yönetici girişi ve çevrim içi veritabanı (ör. Supabase) bağlanmalıdır.</p>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <title>GARDEN | Coffee & More</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="logo">GARDEN</p>
+    <div class="sub">COFFEE & MORE</div>
+    <p class="tagline">A little pause, a better day.</p>
+  </header>
+
+  <main class="menu-wrap">
+    <div class="intro">
+      <div>
+        <h1>Menümüz</h1>
+        <p class="hint">Her yudumda kendine bir mola ver.</p>
+      </div>
+    </div>
+
+    <input id="searchInput" class="search" type="search" placeholder="Menüde ara…" autocomplete="off">
+    <nav id="categoryTabs" class="tabs" aria-label="Menü kategorileri"></nav>
+    <h2 id="sectionTitle" class="section-title">Menü</h2>
+    <section id="productGrid" class="grid"></section>
+    <p id="emptyMessage" class="empty" hidden>Aradığın ürün bulunamadı.</p>
+    <footer>GARDEN · COFFEE & MORE<br><br>GOOD TASTE. GOOD MOMENTS.</footer>
+  </main>
+  <a class="admin-corner" href="admin.html" aria-label="Yönetim paneli" title="Yönetim">···</a>
+  <script src="app.js"></script>
+</body>
+</html>
