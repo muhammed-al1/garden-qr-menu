@@ -1,0 +1,741 @@
+[
+  {
+    "id": 1,
+    "category": "Espresso and More",
+    "name": "Espresso",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 110
+      },
+      {
+        "label": "Büyük",
+        "price": 130
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 2,
+    "category": "Espresso and More",
+    "name": "Espresso Macchiato",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 130
+      },
+      {
+        "label": "Orta",
+        "price": 150
+      },
+      {
+        "label": "Büyük",
+        "price": 170
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 3,
+    "category": "Espresso and More",
+    "name": "Espresso Con Panna",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 120
+      },
+      {
+        "label": "Büyük",
+        "price": 140
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85"
+  },
+  {
+    "id": 4,
+    "category": "Espresso and More",
+    "name": "Türk Kahvesi",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 120
+      },
+      {
+        "label": "Büyük",
+        "price": 140
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=900&q=85"
+  },
+  {
+    "id": 5,
+    "category": "Espresso and More",
+    "name": "Menengiç",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 120
+      },
+      {
+        "label": "Büyük",
+        "price": 140
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 6,
+    "category": "Espresso and More",
+    "name": "Dibek",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 120
+      },
+      {
+        "label": "Büyük",
+        "price": 140
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 7,
+    "category": "Espresso and More",
+    "name": "Damla Sakızlı Türk Kahvesi",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 120
+      },
+      {
+        "label": "Büyük",
+        "price": 140
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85"
+  },
+  {
+    "id": 8,
+    "category": "Espresso and More",
+    "name": "Filtre Kahve",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 150
+      },
+      {
+        "label": "Orta",
+        "price": 170
+      },
+      {
+        "label": "Büyük",
+        "price": 190
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=900&q=85"
+  },
+  {
+    "id": 9,
+    "category": "Espresso and More",
+    "name": "Americano",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 170
+      },
+      {
+        "label": "Orta",
+        "price": 190
+      },
+      {
+        "label": "Büyük",
+        "price": 210
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 10,
+    "category": "Espresso and More",
+    "name": "Cortado",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 140
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 11,
+    "category": "Espresso and More",
+    "name": "Flat White",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 140
+      },
+      {
+        "label": "Orta",
+        "price": 180
+      },
+      {
+        "label": "Büyük",
+        "price": 200
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85"
+  },
+  {
+    "id": 12,
+    "category": "Espresso and More",
+    "name": "Cappuccino",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 150
+      },
+      {
+        "label": "Orta",
+        "price": 170
+      },
+      {
+        "label": "Büyük",
+        "price": 190
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=900&q=85"
+  },
+  {
+    "id": 13,
+    "category": "Espresso and More",
+    "name": "Coffee Latte",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 150
+      },
+      {
+        "label": "Orta",
+        "price": 170
+      },
+      {
+        "label": "Büyük",
+        "price": 190
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 14,
+    "category": "Espresso and More",
+    "name": "White Chocolate Mocha",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 160
+      },
+      {
+        "label": "Orta",
+        "price": 180
+      },
+      {
+        "label": "Büyük",
+        "price": 200
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 15,
+    "category": "Espresso and More",
+    "name": "Coffee Mocha",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 160
+      },
+      {
+        "label": "Orta",
+        "price": 180
+      },
+      {
+        "label": "Büyük",
+        "price": 200
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85"
+  },
+  {
+    "id": 16,
+    "category": "Espresso and More",
+    "name": "Caramel Macchiato",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 160
+      },
+      {
+        "label": "Orta",
+        "price": 180
+      },
+      {
+        "label": "Büyük",
+        "price": 200
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=900&q=85"
+  },
+  {
+    "id": 17,
+    "category": "Espresso and More",
+    "name": "Latte Macchiato",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 160
+      },
+      {
+        "label": "Orta",
+        "price": 180
+      },
+      {
+        "label": "Büyük",
+        "price": 200
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 18,
+    "category": "Espresso and More",
+    "name": "Toffee Nut Latte",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 160
+      },
+      {
+        "label": "Orta",
+        "price": 180
+      },
+      {
+        "label": "Büyük",
+        "price": 200
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 19,
+    "category": "Espresso and More",
+    "name": "Hazelnut Latte",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Küçük",
+        "price": 160
+      },
+      {
+        "label": "Orta",
+        "price": 180
+      },
+      {
+        "label": "Büyük",
+        "price": 200
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85"
+  },
+  {
+    "id": 20,
+    "category": "Cold Coffee",
+    "name": "Iced Latte",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=85"
+  },
+  {
+    "id": 21,
+    "category": "Cold Coffee",
+    "name": "Iced Caramel Latte",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85"
+  },
+  {
+    "id": 22,
+    "category": "Cold Coffee",
+    "name": "Iced Vanilla Latte",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85"
+  },
+  {
+    "id": 23,
+    "category": "Cold Coffee",
+    "name": "Iced Toffee Nut Latte",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=85"
+  },
+  {
+    "id": 24,
+    "category": "Cold Coffee",
+    "name": "Iced Choco Latte",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85"
+  },
+  {
+    "id": 25,
+    "category": "Cold Coffee",
+    "name": "Iced Coco Nut Latte",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85"
+  },
+  {
+    "id": 26,
+    "category": "Cold Coffee",
+    "name": "Iced American",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=85"
+  },
+  {
+    "id": 27,
+    "category": "Cold Coffee",
+    "name": "Iced Mocha",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85"
+  },
+  {
+    "id": 28,
+    "category": "Cold Coffee",
+    "name": "Iced White Mocha",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85"
+  },
+  {
+    "id": 29,
+    "category": "Cold Coffee",
+    "name": "Frappe",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=85"
+  },
+  {
+    "id": 30,
+    "category": "Cold Coffee",
+    "name": "Frappe Caramel",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85"
+  },
+  {
+    "id": 31,
+    "category": "Cold Coffee",
+    "name": "Frappe Vanilla",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85"
+  },
+  {
+    "id": 32,
+    "category": "Cold Coffee",
+    "name": "Frappe Strawberry",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=85"
+  },
+  {
+    "id": 33,
+    "category": "Frozen",
+    "name": "Green Apple Frozen",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1546173159-315724a31696?w=900&q=85"
+  },
+  {
+    "id": 34,
+    "category": "Frozen",
+    "name": "Blueberry Frozen",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?w=900&q=85"
+  },
+  {
+    "id": 35,
+    "category": "Frozen",
+    "name": "Blackberry Frozen",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1546173159-315724a31696?w=900&q=85"
+  },
+  {
+    "id": 36,
+    "category": "Frozen",
+    "name": "Strawberry Frozen",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?w=900&q=85"
+  },
+  {
+    "id": 37,
+    "category": "Frozen",
+    "name": "Passion Fruit Frozen",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1546173159-315724a31696?w=900&q=85"
+  },
+  {
+    "id": 38,
+    "category": "Frozen",
+    "name": "Lime Frozen",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?w=900&q=85"
+  },
+  {
+    "id": 39,
+    "category": "Mocktail",
+    "name": "Virgin Mojito",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900&q=85"
+  },
+  {
+    "id": 40,
+    "category": "Mocktail",
+    "name": "Cool Lime",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?w=900&q=85"
+  },
+  {
+    "id": 41,
+    "category": "Mocktail",
+    "name": "Berry Hibiscus",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900&q=85"
+  },
+  {
+    "id": 42,
+    "category": "Mocktail",
+    "name": "Mint Fresh",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?w=900&q=85"
+  },
+  {
+    "id": 43,
+    "category": "Mocktail",
+    "name": "Lime Splash",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900&q=85"
+  },
+  {
+    "id": 44,
+    "category": "Mocktail",
+    "name": "Blackberry Bliss",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?w=900&q=85"
+  },
+  {
+    "id": 45,
+    "category": "Mocktail",
+    "name": "Melon Breeze",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900&q=85"
+  },
+  {
+    "id": 46,
+    "category": "Çay Çeşitleri",
+    "name": "Kış Çayı",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 47,
+    "category": "Çay Çeşitleri",
+    "name": "Nane Limon",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 48,
+    "category": "Çay Çeşitleri",
+    "name": "Kuşburnu",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85"
+  },
+  {
+    "id": 49,
+    "category": "Çay Çeşitleri",
+    "name": "Papatya Çayı",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=900&q=85"
+  },
+  {
+    "id": 50,
+    "category": "Çay Çeşitleri",
+    "name": "Elma Tarçın",
+    "price": 180,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 51,
+    "category": "Çay Çeşitleri",
+    "name": "Monet Garden Çayı",
+    "price": 190,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 52,
+    "category": "Hot Drinks",
+    "name": "Chai Tea Latte",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Fiyat 1",
+        "price": 170
+      },
+      {
+        "label": "Fiyat 2",
+        "price": 190
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 53,
+    "category": "Hot Drinks",
+    "name": "Sıcak Çikolata",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Fiyat 1",
+        "price": 160
+      },
+      {
+        "label": "Fiyat 2",
+        "price": 180
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 54,
+    "category": "Hot Drinks",
+    "name": "Sıcak Beyaz Çikolata",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Fiyat 1",
+        "price": 160
+      },
+      {
+        "label": "Fiyat 2",
+        "price": 180
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85"
+  },
+  {
+    "id": 55,
+    "category": "Hot Drinks",
+    "name": "Salep",
+    "price": null,
+    "sizes": [
+      {
+        "label": "Fiyat 1",
+        "price": 160
+      },
+      {
+        "label": "Fiyat 2",
+        "price": 180
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=900&q=85"
+  },
+  {
+    "id": 56,
+    "category": "Extra",
+    "name": "Nargile",
+    "price": 600,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=900&q=85"
+  },
+  {
+    "id": 57,
+    "category": "Extra",
+    "name": "Espresso Shot",
+    "price": 30,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  },
+  {
+    "id": 58,
+    "category": "Extra",
+    "name": "Şurup",
+    "price": 20,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85"
+  },
+  {
+    "id": 59,
+    "category": "Extra",
+    "name": "Krema",
+    "price": 20,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85"
+  },
+  {
+    "id": 60,
+    "category": "Extra",
+    "name": "Çay",
+    "price": 30,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e76?w=900&q=85"
+  },
+  {
+    "id": 61,
+    "category": "Extra",
+    "name": "Fincan Çay",
+    "price": 60,
+    "sizes": [],
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+  }
+]
